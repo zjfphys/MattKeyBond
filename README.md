@@ -18,20 +18,12 @@ The [MgB₂ example](MgB2/) includes all three files and reference results. You 
 
 ## Requirements for a new material
 
-- Linux, Bash, GNU Fortran, MPI, OpenBLAS, LAPACK and FFTW3.
-- **Set `ESPRESSO_PSEUDO` to your local [PSLibrary 1.0.0](https://dalcorso.github.io/pslibrary/) PBE directory** containing the `.UPF` files named in [QEinit.f90](src/QEinit.f90).
-- Build `QEinit.x` and `MattKeyBond.x` separately from [src/](src/).
-- Build Quantum ESPRESSO 7.1 after replacing `PP/src/projwfc.f90` with [the supplied version](qe-update/projwfc.f90).
-- Add `QEinit.x`, `pw.x`, `projwfc.x` and `MattKeyBond.x` to your `PATH`.
-
-## Run
-
-In a fresh directory, provide a `POSCAR` with element symbols and a `KPOINTS` file with an unshifted Γ-centered mesh. Run [qe.sh](qe.sh) with **16 MPI processes and one thread per process**.
-
-```bash
-bash /path/to/MattKeyBond/qe.sh
-```
-
-The script runs SCF, NSCF, orbital projection and MattKeyBond analysis at the supplied geometry. Results are written to `mkb.out` and the `.dat` files in the same directory.
+- Required environment: Linux, Bash, GNU Fortran, MPI, OpenBLAS, LAPACK, and FFTW3.
+- Compile `QEinit.x` and `MattKeyBond.x` separately from [src/](src/).
+- Replace `PP/src/projwfc.f90` with [the supplied version](qe-update/projwfc.f90) before compiling Quantum ESPRESSO 7.1.
+- Run `QEinit.x` with `POSCAR` and `KPOINTS` to generate `QE-STRC` and the QE input files. Set the pseudopotential directory to your local PSLibrary 1.0.0 PBE pseudopotential library.
+- Most of computational parameters of QE can be adjusted as needed. The crystal structure, unshifted k-point mesh, pseudopotentials, and NSCF band count must remain consistent with `QE-STRC`. Keep `lwrite_overlaps = .true.` and `lsym = .false.` in `proj.in`.
+- Perform SCF and NSCF calculations using `pw.x`, followed by orbital projection using `projwfc.x` and bonding and SEPR analyses using `MattKeyBond.x`.
+- See [qe.sh](qe.sh) for a complete workflow using 16 MPI processes.
 
 **Contact** · [Jian-Feng Zhang](mailto:jianfeng.zhang@hpstar.ac.cn)
