@@ -1,0 +1,36 @@
+ &control
+    calculation='nscf'
+    prefix='bond',
+    pseudo_dir = '/public1/home/t6s000299/soft/qe/pslibrary.1.0.0/pbe/PSEUDOPOTENTIALS/',
+    outdir='./tmp/'
+    wf_collect=.true.
+    verbosity ='high'
+/
+&system
+    ibrav=  0 
+    nat= 3 
+    ntyp= 2
+    occupations='smearing', smearing='gaussian', degauss=0.004,
+    nbnd =    31
+    ecutwfc =  126.1
+    ecutrho =  517.4
+!    nosym = .true.
+!    noinv = .true.
+/
+&electrons
+    mixing_beta = 0.7
+    diagonalization='cg'
+/
+CELL_PARAMETERS { angstrom }
+      3.04220894      0.00000000      0.00000000
+     -1.52110447      2.63463022      0.00000000
+      0.00000000      0.00000000      3.48962357
+ATOMIC_SPECIES
+Mg   24.310  Mg.pbe-spn-rrkjus_psl.1.0.0.UPF
+B   10.810  B.pbe-n-rrkjus_psl.1.0.0.UPF
+ATOMIC_POSITIONS {crystal}
+   Mg      0.00000000      0.00000000      0.00000000
+    B      0.66666667      0.33333333      0.50000000
+    B      0.33333333      0.66666667      0.50000000
+K_POINTS {automatic}
+   12   12   12    0    0    0

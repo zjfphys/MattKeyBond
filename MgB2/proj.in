@@ -1,0 +1,6 @@
+&projwfc
+outdir='./tmp/'
+prefix='bond'
+lwrite_overlaps = .true.
+!lsym = .false.
+/
