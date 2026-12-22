@@ -1,0 +1,209 @@
+ Welcome to MattKeyBond package. 
+ If you encounter any issues, please contact me:
+ jianfeng.zhang@hpstar.ac.cn
+
+
+ Basic information:
+  ntype     =     2
+  natom     =     3
+  natomwfc  =    16
+  natomorb  =     9
+  nkpoint   =   133
+  nband     =    31
+  k-mesh    =    12   12   12
+  BVK-size  =     6    6    6
+  Ef(eV)    =    9.34225
+
+
+ Full BZ k-space calculation.
+  k-point: (   1/ 108 ) calculation completed
+  k-point: (   2/ 108 ) calculation completed
+  k-point: (   3/ 108 ) calculation completed
+  k-point: (   4/ 108 ) calculation completed
+  k-point: (   5/ 108 ) calculation completed
+  k-point: (   6/ 108 ) calculation completed
+  k-point: (   7/ 108 ) calculation completed
+  k-point: (   8/ 108 ) calculation completed
+  k-point: (   9/ 108 ) calculation completed
+  k-point: (  10/ 108 ) calculation completed
+  k-point: (  11/ 108 ) calculation completed
+  k-point: (  12/ 108 ) calculation completed
+  k-point: (  13/ 108 ) calculation completed
+  k-point: (  14/ 108 ) calculation completed
+  k-point: (  15/ 108 ) calculation completed
+  k-point: (  16/ 108 ) calculation completed
+  k-point: (  17/ 108 ) calculation completed
+  k-point: (  18/ 108 ) calculation completed
+  k-point: (  19/ 108 ) calculation completed
+  k-point: (  20/ 108 ) calculation completed
+  k-point: (  21/ 108 ) calculation completed
+  k-point: (  22/ 108 ) calculation completed
+  k-point: (  23/ 108 ) calculation completed
+  k-point: (  24/ 108 ) calculation completed
+  k-point: (  25/ 108 ) calculation completed
+  k-point: (  26/ 108 ) calculation completed
+  k-point: (  27/ 108 ) calculation completed
+  k-point: (  28/ 108 ) calculation completed
+  k-point: (  29/ 108 ) calculation completed
+  k-point: (  30/ 108 ) calculation completed
+  k-point: (  31/ 108 ) calculation completed
+  k-point: (  32/ 108 ) calculation completed
+  k-point: (  33/ 108 ) calculation completed
+  k-point: (  34/ 108 ) calculation completed
+  k-point: (  35/ 108 ) calculation completed
+  k-point: (  36/ 108 ) calculation completed
+  k-point: (  37/ 108 ) calculation completed
+  k-point: (  38/ 108 ) calculation completed
+  k-point: (  39/ 108 ) calculation completed
+  k-point: (  40/ 108 ) calculation completed
+  k-point: (  41/ 108 ) calculation completed
+  k-point: (  42/ 108 ) calculation completed
+  k-point: (  43/ 108 ) calculation completed
+  k-point: (  44/ 108 ) calculation completed
+  k-point: (  45/ 108 ) calculation completed
+  k-point: (  46/ 108 ) calculation completed
+  k-point: (  47/ 108 ) calculation completed
+  k-point: (  48/ 108 ) calculation completed
+  k-point: (  49/ 108 ) calculation completed
+  k-point: (  50/ 108 ) calculation completed
+  k-point: (  51/ 108 ) calculation completed
+  k-point: (  52/ 108 ) calculation completed
+  k-point: (  53/ 108 ) calculation completed
+  k-point: (  54/ 108 ) calculation completed
+  k-point: (  55/ 108 ) calculation completed
+  k-point: (  56/ 108 ) calculation completed
+  k-point: (  57/ 108 ) calculation completed
+  k-point: (  58/ 108 ) calculation completed
+  k-point: (  59/ 108 ) calculation completed
+  k-point: (  60/ 108 ) calculation completed
+  k-point: (  61/ 108 ) calculation completed
+  k-point: (  62/ 108 ) calculation completed
+  k-point: (  63/ 108 ) calculation completed
+  k-point: (  64/ 108 ) calculation completed
+  k-point: (  65/ 108 ) calculation completed
+  k-point: (  66/ 108 ) calculation completed
+  k-point: (  67/ 108 ) calculation completed
+  k-point: (  68/ 108 ) calculation completed
+  k-point: (  69/ 108 ) calculation completed
+  k-point: (  70/ 108 ) calculation completed
+  k-point: (  71/ 108 ) calculation completed
+  k-point: (  72/ 108 ) calculation completed
+  k-point: (  73/ 108 ) calculation completed
+  k-point: (  74/ 108 ) calculation completed
+  k-point: (  75/ 108 ) calculation completed
+  k-point: (  76/ 108 ) calculation completed
+  k-point: (  77/ 108 ) calculation completed
+  k-point: (  78/ 108 ) calculation completed
+  k-point: (  79/ 108 ) calculation completed
+  k-point: (  80/ 108 ) calculation completed
+  k-point: (  81/ 108 ) calculation completed
+  k-point: (  82/ 108 ) calculation completed
+  k-point: (  83/ 108 ) calculation completed
+  k-point: (  84/ 108 ) calculation completed
+  k-point: (  85/ 108 ) calculation completed
+  k-point: (  86/ 108 ) calculation completed
+  k-point: (  87/ 108 ) calculation completed
+  k-point: (  88/ 108 ) calculation completed
+  k-point: (  89/ 108 ) calculation completed
+  k-point: (  90/ 108 ) calculation completed
+  k-point: (  91/ 108 ) calculation completed
+  k-point: (  92/ 108 ) calculation completed
+  k-point: (  93/ 108 ) calculation completed
+  k-point: (  94/ 108 ) calculation completed
+  k-point: (  95/ 108 ) calculation completed
+  k-point: (  96/ 108 ) calculation completed
+  k-point: (  97/ 108 ) calculation completed
+  k-point: (  98/ 108 ) calculation completed
+  k-point: (  99/ 108 ) calculation completed
+  k-point: ( 100/ 108 ) calculation completed
+  k-point: ( 101/ 108 ) calculation completed
+  k-point: ( 102/ 108 ) calculation completed
+  k-point: ( 103/ 108 ) calculation completed
+  k-point: ( 104/ 108 ) calculation completed
+  k-point: ( 105/ 108 ) calculation completed
+  k-point: ( 106/ 108 ) calculation completed
+  k-point: ( 107/ 108 ) calculation completed
+  k-point: ( 108/ 108 ) calculation completed
+
+
+ Calculate pdos......
+  Output dos/pdos_CWF.dat
+  In tetrahedra method, 
+  N(Ef) =  0.707 states/eV/u.c.
+
+
+ Bond analysis......
+  There are   15 atomic pairs within 3.0\AA.
+  Output inter-atomic icohp.dat
+  Output inter-atomic H and D matrix
+  Output inter-atomic SVD bond analysis
+
+
+
+
+
+###################################################################################
+##   Now we calculate the phonon Gamma(Im) within the exponential approximation. ##
+## Here we only focus on the total phonon linewidth: \Sum_q\nu gamma_q\nu. Ther- ##
+## -efore we can take a simplified calculation to avoid the double delta functi- ##
+## -on summation. The electronic state information on a finer k-mesh was got by  ##
+## using the Closest Wannier Functional interpolation method.                    ##
+###################################################################################
+
+     Reading CWF_HR.dat file. 
+     Setup complete.
+     The new finer k-mesh was    48   48   48
+     Total CPU time spent is:     5.06 secs.
+
+     Now we calculate \gamma_{A\alpha A\alpha}.
+     Vibration mode   1 /   9 complete.
+     Total CPU time spent is:     7.86 secs.
+
+     Vibration mode   2 /   9 complete.
+     Total CPU time spent is:    10.69 secs.
+
+     Vibration mode   3 /   9 complete.
+     Total CPU time spent is:    13.72 secs.
+
+     Vibration mode   4 /   9 complete.
+     Total CPU time spent is:    17.84 secs.
+
+     Vibration mode   5 /   9 complete.
+     Total CPU time spent is:    22.13 secs.
+
+     Vibration mode   6 /   9 complete.
+     Total CPU time spent is:    26.31 secs.
+
+     Vibration mode   7 /   9 complete.
+     Total CPU time spent is:    30.53 secs.
+
+     Vibration mode   8 /   9 complete.
+     Total CPU time spent is:    34.70 secs.
+
+     Vibration mode   9 /   9 complete.
+     Total CPU time spent is:    39.04 secs.
+
+     Calculation complete. 
+     In gauss broaden of  0.2500 eV.
+     N(Ef) =     0.682185 states/eV/unitcell. 
+
+     \Xi_{A\alpha} (meV): 
+     No. | Atom |    x    |    y    |    z    |  Total  |
+       1    Mg        3.52      3.51      4.21      6.51
+       2     B       22.92     22.91      4.60     32.74
+       3     B       22.93     22.91      4.60     32.74
+     Total is:        46.75
+
+     \chi_{A\alpha} (meV*u^1/2): 
+     No. | Atom |    x    |    y    |    z    |  Total  |
+       1    Mg       17.34     17.29     20.78     32.12
+       2     B       75.37     75.34     15.11    107.63
+       3     B       75.40     75.31     15.11    107.63
+     Total is:       155.57
+
+ Calculate COHP......
+  Output cohp.dat
+
+
+ Total CPU time spent is:    39.42 secs.
+ Program will exterminate.
