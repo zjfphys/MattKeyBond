@@ -19,10 +19,10 @@ The [MgB₂ example](MgB2/) includes all three files and reference results. You 
 ## Requirements for a new material
 
 - Linux, Bash, GNU Fortran, MPI, OpenBLAS, LAPACK and FFTW3.
+- **Set `ESPRESSO_PSEUDO` to your local [PSLibrary 1.0.0](https://dalcorso.github.io/pslibrary/) PBE directory** containing the `.UPF` files named in [QEinit.f90](src/QEinit.f90).
 - Build `QEinit.x` and `MattKeyBond.x` separately from [src/](src/).
 - Build Quantum ESPRESSO 7.1 after replacing `PP/src/projwfc.f90` with [the supplied version](qe-update/projwfc.f90).
 - Add `QEinit.x`, `pw.x`, `projwfc.x` and `MattKeyBond.x` to your `PATH`.
-- **Set `ESPRESSO_PSEUDO` to your local [PSLibrary 1.0.0](https://dalcorso.github.io/pslibrary/) PBE directory** containing the `.UPF` files named in [QEinit.f90](src/QEinit.f90). If rerunning the archived MgB₂ QE inputs, update `pseudo_dir` in both [scf.in](MgB2/scf.in) and [nscf.in](MgB2/nscf.in).
 
 ## Run
 
